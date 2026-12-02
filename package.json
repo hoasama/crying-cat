@@ -2,18 +2,31 @@
   "name": "crying-cat",
   "displayName": "Crying Cat",
   "description": "An animated pixel cat in your sidebar.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "hoasama",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/hoasama/crying-cat" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hoasama/crying-cat"
+  },
   "icon": "icon.png",
-  "categories": ["Other"],
-  "engines": { "vscode": "^1.74.0" },
+  "categories": [
+    "Other"
+  ],
+  "engines": {
+    "vscode": "^1.74.0"
+  },
   "main": "./extension.js",
   "activationEvents": [],
   "contributes": {
     "views": {
-      "explorer": [{ "type": "webview", "id": "seasons.view", "name": "Crying Cat" }]
+      "explorer": [
+        {
+          "type": "webview",
+          "id": "seasons.view",
+          "name": "Crying Cat"
+        }
+      ]
     }
   }
 }
