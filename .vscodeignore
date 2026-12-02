@@ -1,0 +1,7 @@
+.vscode/**
+.gitignore
+preview.html
+*.vsix
+assets/**
+!assets/crying_cat_dance/crying_cat_dance_sheet.png
+images/**
