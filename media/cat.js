@@ -8,6 +8,18 @@
   const cv = document.getElementById('c'), g = cv.getContext('2d');
   cv.width = cv.height = SIZE;
 
+  // Show the sprite at a whole multiple of its size (in device pixels) so every pixel stays square;
+  // below 1x there is no whole multiple left, so shrink to fit rather than get cut off.
+  const MAX_CSS = 192;
+  const fit = () => {
+    const dpr = window.devicePixelRatio || 1;
+    const room = Math.min(innerWidth, innerHeight, MAX_CSS) * dpr;
+    const device = room < SIZE ? room : Math.floor(room / SIZE) * SIZE;
+    cv.style.width = cv.style.height = `${device / dpr}px`;
+  };
+  addEventListener('resize', fit);
+  fit();
+
   let shown = -1;
   const loop = (ms) => {
     requestAnimationFrame(loop);

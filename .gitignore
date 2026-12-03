@@ -1,5 +1,6 @@
 *.vsix
 node_modules/
-# only the dance frames are published; other assets stay local
+# only the animation frames are published; other assets stay local
 assets/*
 !assets/crying_cat_dance/
+.claude/

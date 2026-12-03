@@ -1,4 +1,5 @@
 .vscode/**
+.claude/**
 .gitignore
 preview.html
 *.vsix
